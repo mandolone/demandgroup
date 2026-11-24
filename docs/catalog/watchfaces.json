@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-11T06:48:21Z",
+  "updatedAt": "2026-11-24T22:37:24Z",
   "apps": [
     {
       "packageName": "com.watchfacestudio.artemis2celebration",
@@ -37,6 +37,12 @@
       "title": "Kanji Wave Japanese Watch Face",
       "shortDescription": "Japanese kanji time, parallax waves, weather and liquid step-goal animation.",
       "imageUrl": "https://play-lh.googleusercontent.com/XhSDJKAhl8BTygZuSV204Dj2iLLBwV6xR8g0b-9OP3_xlYbwSG78CBHAogWfakeEBJ2tttmUjBm2c-7Jzy0P98w=s512-rw"
+    },
+    {
+      "packageName": "com.watchfacestudio.lacunastudio",
+      "title": "LACUNA Weather Watch Face",
+      "shortDescription": "Weather landscapes, cutout or solid time, app shortcuts and a weather-aware AOD",
+      "imageUrl": "https://play-lh.googleusercontent.com/hC84FCFnfEyLNsMG7awJUd8LgRh6GC1Hk69MxrRw8yZhe1lCyqF2zgBcD07fzggcx7-c_GP4ziNtk13_s4sb=s512-rw"
     },
     {
       "packageName": "com.watchfacestudio.lavaorange",
