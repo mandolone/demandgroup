@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-24T22:37:24Z",
+  "updatedAt": "2026-11-25T21:51:00Z",
   "apps": [
     {
       "packageName": "com.watchfacestudio.artemis2celebration",
       "title": "Artemis II Moon Phase Digital",
-      "shortDescription": "A moon phase watch face with digital time, weather forecasts and world time",
+      "shortDescription": "Moon phase watch face: colour themes, weather, world time & optional animation",
       "imageUrl": "https://play-lh.googleusercontent.com/hq1Ut1pPyhHG7GHTEUZKw4PX1Oi-DBYDgUGDcFxtKVDUcAdSXozenvteMaVWXIVs8WEOUO4VfkPZpUwUVeeZZQ=s512-rw"
     },
     {
