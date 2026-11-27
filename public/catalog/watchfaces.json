@@ -1,12 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-25T21:51:00Z",
+  "updatedAt": "2026-11-27T08:49:54Z",
   "apps": [
     {
       "packageName": "com.watchfacestudio.artemis2celebration",
       "title": "Artemis II Moon Phase Digital",
       "shortDescription": "Moon phase watch face: colour themes, weather, world time & optional animation",
       "imageUrl": "https://play-lh.googleusercontent.com/hq1Ut1pPyhHG7GHTEUZKw4PX1Oi-DBYDgUGDcFxtKVDUcAdSXozenvteMaVWXIVs8WEOUO4VfkPZpUwUVeeZZQ=s512-rw"
+    },
+    {
+      "packageName": "com.watchfacestudio.chinesezodiacimperial",
+      "title": "Chinese Zodiac: Imperial",
+      "shortDescription": "Animated zodiac hours, lunar calendar and your Chinese sign. Wear OS watch face.",
+      "imageUrl": "https://play-lh.googleusercontent.com/VWe0F2vHx95zYNNtFVRBlQ0_ltenOVKQ1cO_UNKFZN54ZHzF-_R2d8h2_M9FNHMQTpcnshZHoDuJQ0pFkkmkdA=s512-rw"
     },
     {
       "packageName": "com.watchfacestudio.cyber",
