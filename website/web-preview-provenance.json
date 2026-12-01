@@ -1,0 +1,156 @@
+{
+  "solar-flare": {
+    "src": "/products/web-previews/solar-flare.mp4",
+    "caption": "Product animation preview. Example data.",
+    "duration": 20,
+    "width": 450,
+    "height": 450,
+    "bytes": 819595,
+    "original": "dial-preview.mp4",
+    "sha256": "6125148997831b9f9c1175ba42da3daf8dab7f94c16a9a9df5d25429bccf3e5c",
+    "operation": "First 20s from 0s; proportional resize, H.264 encode, audio removed; no change to playback speed."
+  },
+  "zodiac": {
+    "src": "/products/web-previews/zodiac.mp4",
+    "caption": "Recorded editor preview. Example time and data.",
+    "duration": 20,
+    "width": 448,
+    "height": 448,
+    "bytes": 410853,
+    "original": "zodiac-real.mp4",
+    "sha256": "8dc17c0468b74ae92a725bbfdbc4070d4aa5505acaccbf6bf8c569487d5032d3",
+    "operation": "First 20s from 0s; proportional resize, H.264 encode, audio removed; no change to playback speed."
+  },
+  "long-distance-call": {
+    "src": "/products/web-previews/long-distance-call.mp4",
+    "caption": "Watch face preview. Contact portraits and complication choices are illustrative.",
+    "duration": 20,
+    "width": 450,
+    "height": 450,
+    "bytes": 625158,
+    "original": "demo.mp4",
+    "sha256": "2cd3e6cc14ed95586fcfa881a61c360e7583452d3ce1452bef7a6988b35d3cb5",
+    "operation": "First 20s from 0s; proportional resize, H.264 encode, audio removed; no change to playback speed."
+  },
+  "megastructure": {
+    "src": "/products/web-previews/megastructure.mp4",
+    "caption": "Recorded editor preview with simulated storm weather and example data.",
+    "duration": 5,
+    "width": 450,
+    "height": 450,
+    "bytes": 190582,
+    "original": "03_storm.mp4",
+    "sha256": "a7e6efff73c5406a166bfd545474ff83f011dce40dcb160e322556e2e3252eaa",
+    "operation": "First 5.23s from 0s; proportional resize, H.264 encode, audio removed; no change to playback speed."
+  },
+  "r4-star": {
+    "src": "/products/web-previews/r4-star.mp4",
+    "caption": "Recorded editor preview. Example time and activity data.",
+    "duration": 12,
+    "width": 478,
+    "height": 478,
+    "bytes": 117756,
+    "original": "r4star-original.mov",
+    "sha256": "dd267d5c48d0222ea960c614dbf3c1fb3aadb76b25937e7afc93a38c16d396c8",
+    "operation": "First 12s from 0s; proportional resize, H.264 encode, audio removed; no change to playback speed."
+  },
+  "r5s": {
+    "src": "/products/web-previews/r5s.mp4",
+    "caption": "Recorded editor preview. Example time, step progress and colour settings.",
+    "duration": 14,
+    "width": 478,
+    "height": 478,
+    "bytes": 108530,
+    "original": "r5s-original.mov",
+    "sha256": "922b47fb29b82559f1d436f90ebaad1470f98306f883054c3e76e3a6aaa23fed",
+    "operation": "First 14s from 13s; proportional resize, H.264 encode, audio removed; no change to playback speed."
+  },
+  "cyber-mechanica": {
+    "src": "/products/web-previews/cyber-mechanica.mp4",
+    "caption": "Recorded editor preview. Example time, colour settings and data.",
+    "duration": 12,
+    "width": 478,
+    "height": 478,
+    "bytes": 93683,
+    "original": "cyber-original.mov",
+    "sha256": "10f26af6e01d9c418764a1e2df3f7ffb315a76418017ba9c9922d3e8f2df5bf6",
+    "operation": "First 12s from 1s; proportional resize, H.264 encode, audio removed; no change to playback speed."
+  },
+  "gear-weirdo": {
+    "src": "/products/web-previews/gear-weirdo.mp4",
+    "caption": "Recorded editor preview of Weirdo mode. Example time and data.",
+    "duration": 16,
+    "width": 478,
+    "height": 478,
+    "bytes": 80768,
+    "original": "gear-original.mov",
+    "sha256": "d00a1b4534af3d4c527684b4bf0fc6b910748e8dbbb3aad3b1c6d66d45767455",
+    "operation": "First 16s from 44s; proportional resize, H.264 encode, audio removed; no change to playback speed."
+  },
+  "grunge-rock": {
+    "src": "/products/web-previews/grunge-rock.mp4",
+    "caption": "Recorded editor preview. Example time and data.",
+    "duration": 16,
+    "width": 478,
+    "height": 478,
+    "bytes": 232885,
+    "original": "grunge-original.mov",
+    "sha256": "1e65a72112b80ad56462d365f3e817ac9884bd5181b26205c07f7c96a4dd571e",
+    "operation": "First 16s from 0s; proportional resize, H.264 encode, audio removed; no change to playback speed."
+  },
+  "outfit": {
+    "src": "/products/web-previews/outfit.mp4",
+    "caption": "Recorded editor preview. Colour selections and values are examples.",
+    "duration": 16,
+    "width": 324,
+    "height": 436,
+    "bytes": 66594,
+    "original": "Outfit video.mov",
+    "sha256": "98dfe18acb97e8d0544bd80d6f88d28a13f48910c0277a1add1644fabdb4f983",
+    "operation": "First 16 seconds; original upright pixel orientation retained by ignoring erroneous 90-degree rotation metadata; proportional H.264 encode, audio removed; playback speed unchanged."
+  },
+  "artemis-ii": {
+    "src": "/products/web-previews/artemis-ii.mp4",
+    "caption": "Product animation preview made with native artwork. Example time and data.",
+    "duration": 16,
+    "width": 540,
+    "height": 960,
+    "bytes": 245102,
+    "original": "Artemis-II-TikTok-16s.mp4",
+    "sha256": "926ce0973c8a6ff1536153bc8f773366d14b9a71ca4f92f6c9b06a887675eb28",
+    "operation": "First 16s from 0s; proportional resize, H.264 encode, audio removed; no change to playback speed."
+  },
+  "lacuna": {
+    "src": "/products/web-previews/lacuna.mp4",
+    "caption": "Product animation preview of rain, snow and nighttime. Example data.",
+    "duration": 12,
+    "width": 540,
+    "height": 960,
+    "bytes": 133489,
+    "original": "Lacuna-Reel-Weather-View-1080x1920.mp4",
+    "sha256": "bd1fdea4659d218711351f1d118c0c9a3d2455ef968ae8abbe7d08add740b37a",
+    "operation": "First 11.8s from 0s; proportional resize, H.264 encode, audio removed; no change to playback speed."
+  },
+  "chinese-zodiac-imperial": {
+    "src": "/products/web-previews/chinese-zodiac-imperial.mp4",
+    "caption": "Product animation preview made with native artwork. Example dates, time and sign selections.",
+    "duration": 15,
+    "width": 540,
+    "height": 960,
+    "bytes": 496598,
+    "original": "Chinese-Reel-Your-Sign-1080x1920.mp4",
+    "sha256": "452f2073b85f67473844b272d5ec2c806f0c3113529310cd5f218a82d93e599c",
+    "operation": "First 15.1s from 0s; proportional resize, H.264 encode, audio removed; no change to playback speed."
+  },
+  "flat-earth": {
+    "src": "/products/web-previews/flat-earth.mp4",
+    "caption": "Product animation preview made with native artwork. Example time and weather.",
+    "duration": 18,
+    "width": 540,
+    "height": 960,
+    "bytes": 587793,
+    "original": "FlatEarthShortsReel.mp4",
+    "sha256": "e0d7a0eb0d3b115476efcc9ebbe7486e395265cf49baac0dc03a7f52e5eee9c7",
+    "operation": "First 18s from 0s; proportional resize, H.264 encode, audio removed; no change to playback speed."
+  }
+}

@@ -25,3 +25,16 @@ On phones, homepage previews can be moved manually with visible Previous/Next co
 - Matteo Dini: search and recent product cards — https://www.matteodinimd.com/
 - Baymard’s product-list research supports user-controlled incremental loading — https://baymard.com/blog/product-listing-page-plp-ux
 - Nielsen Norman Group discusses visibility and control limitations of automatic carousels — https://www.nngroup.com/articles/designing-effective-carousels/
+
+
+## 1 December 2026: released catalog and social bio page
+
+The public storefront now contains all 21 products verified in the official Google Play feed. LACUNA and Chinese Zodiac: Imperial have their own product pages; Flat Earth is available and has its verified purchase destination. These statuses supersede the November preview notes above.
+
+`/links/` is the permanent social bio destination. Orange, Solar Flare and Zodiac are featured first, followed by three recent releases. Other faces remain available through native progressive disclosure and a small client-side search. Each face has an original image, concise description and direct Google Play link. No visitor analytics or new cookies were added. Existing site privacy/support pages remain in place.
+
+Twenty products have user-initiated video previews, shared with the product pages. Video sources are attached only after opening a preview; playback starts muted, has native controls, and pauses when closed, hidden or when another preview opens. Native details and direct video links work without JavaScript. Ukiyo Wave has authentic stills because the available promotional clip does not demonstrate its actual motion.
+
+`website/bio-page.mjs`, `bio.css`, `bio.js` and `preview.css` are source files; `build-storefront.mjs` generates matching `docs`, `public` and framework copies. Product video metadata is in `products.json`; source filenames/hashes and media transformations are documented in `web-preview-provenance.json`. Previews are editor recordings or native-artwork compositions, with example data; they are not labelled as hardware recordings. LACUNA uses only the weather segment, excluding the simulated tap sequence.
+
+Use the bio URL for profile links; stories about a particular face should point straight to its Google Play listing or individual product page. Do not treat tagged buttons as collected analytics: no click counter is installed.

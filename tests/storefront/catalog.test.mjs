@@ -8,7 +8,7 @@ test('search, availability and collection filters combine; URL state restores ex
  let state=catalogState('?collection=space&status=available&q=voyager&shown=24',collections);
  assert.equal(state.shown,24);assert.equal(filterProducts(products,state).length,2);
  const roundtrip=catalogState('?'+stateSearch(state),collections);assert.deepEqual(roundtrip,state);
- state=catalogState('?collection=worlds&status=coming-soon',collections);assert.deepEqual(filterProducts(products,state).map(p=>p.slug),['flat-earth']);
+ state=catalogState('?collection=worlds&status=coming-soon',collections);assert.deepEqual(filterProducts([...products,{slug:'future-preview',category:'worlds',status:'coming-soon',title:'Future preview',description:'An unannounced face'}],state).map(p=>p.slug),['future-preview']);
  assert.equal(filterProducts(products,{...state,q:'NO SUCH DIAL'}).length,0);
  const bad=catalogState('?collection=unknown&status=private&shown=-1&sort=popular',collections);assert.equal(bad.collection,'all');assert.equal(bad.status,'all');assert.equal(bad.shown,PAGE_SIZE);assert.equal(bad.sort,'featured');
 });
@@ -25,7 +25,7 @@ test('every released face is linked to a verified companion-catalog package; pre
 test('homepage is curated; the complete static catalog stays accessible without JavaScript',async()=>{
  const home=await read('docs/index.html'),catalog=await read('docs/watch-faces/index.html');
  assert.equal((home.match(/class="launch-card"/g)||[]).length,4);assert.doesNotMatch(home,/class="watch-card"/);
- for(const slug of ['flat-earth','long-distance-call','megastructure','solar-flare'])assert.ok(home.includes('/watch-faces/'+slug+'/'));
+ for(const slug of ['chinese-zodiac-imperial','lacuna','long-distance-call','megastructure'])assert.ok(home.includes('/watch-faces/'+slug+'/'));
  assert.equal((catalog.match(/data-product-card /g)||[]).length,products.length);assert.match(catalog,/id="catalog-filters"/);assert.match(catalog,/id="load-more"/);assert.match(catalog,/<noscript>/);
  assert.equal(home,await read('public/index.html'));
  assert.doesNotMatch(await read('docs/sitemap.xml'),/exclusive/);

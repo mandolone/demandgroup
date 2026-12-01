@@ -1,22 +1,51 @@
 [
   {
-    "slug": "flat-earth",
-    "title": "Flat Earth",
-    "description": "An antique-inspired miniature world, with weather, moon phases and a playful perspective on time.",
+    "slug": "chinese-zodiac-imperial",
+    "title": "Chinese Zodiac: Imperial",
+    "description": "Animated Chinese zodiac hours, a lunar calendar and your personal animal in a gold-detailed analog dial.",
     "category": "worlds",
-    "status": "coming-soon",
-    "promo": "/products/new-releases/flat-earth-campaign.webp",
-    "image": "/products/new-releases/flat-earth-dial.webp",
-    "mediaNote": "Original watch-face preview. Example values.",
+    "status": "available",
+    "package": "com.watchfacestudio.chinesezodiacimperial",
+    "image": "/products/web-previews/chinese-zodiac-imperial.webp",
+    "mediaNote": "Original watch-face artwork. Dates, time and personal sign are examples.",
     "features": [
-      "An antique-map world on your wrist",
-      "Weather and moon phases",
-      "A playful, illustrated approach to digital time"
-    ]
+      "An animated animal for the current Chinese double-hour",
+      "A personal birth-year animal and five element-inspired themes",
+      "Chinese lunar month/day, moon phase and everyday information"
+    ],
+    "video": {
+      "src": "/products/web-previews/chinese-zodiac-imperial.mp4",
+      "caption": "Product animation preview made with native artwork. Example dates, time and sign selections.",
+      "duration": 15,
+      "width": 540,
+      "height": 960
+    }
+  },
+  {
+    "slug": "lacuna",
+    "title": "LACUNA Weather Watch Face",
+    "description": "A sculpted digital dashboard with weather landscapes, cutout time and six configurable app shortcuts.",
+    "category": "worlds",
+    "status": "available",
+    "package": "com.watchfacestudio.lacunastudio",
+    "image": "/products/web-previews/lacuna.webp",
+    "mediaNote": "Original watch-face artwork with example time and weather data.",
+    "features": [
+      "Digital time with cutout and solid styles",
+      "Weather landscapes with daytime and nighttime artwork",
+      "Six configurable shortcuts for compatible apps installed on your watch"
+    ],
+    "video": {
+      "src": "/products/web-previews/lacuna.mp4",
+      "caption": "Product animation preview of rain, snow and nighttime. Example data.",
+      "duration": 12,
+      "width": 540,
+      "height": 960
+    }
   },
   {
     "slug": "long-distance-call",
-    "title": "Long Distance Call",
+    "title": "Long Distance Call Watch Face",
     "description": "Keep your people close. A flowing two-part dial with world-clock displays and space for the people you miss.",
     "category": "everyday",
     "status": "available",
@@ -28,11 +57,18 @@
       "World-clock displays",
       "Contact portraits and shortcuts shown as personalization examples"
     ],
-    "package": "com.watchfacestudio.longdistancecall"
+    "package": "com.watchfacestudio.longdistancecall",
+    "video": {
+      "src": "/products/web-previews/long-distance-call.mp4",
+      "caption": "Watch face preview. Contact portraits and complication choices are illustrative.",
+      "duration": 20,
+      "width": 450,
+      "height": 450
+    }
   },
   {
     "slug": "megastructure",
-    "title": "Megastructure",
+    "title": "Megastructure Cyberpunk Face",
     "description": "A cyberpunk city that changes atmosphere with the weather and the time of day. A small world with monumental depth.",
     "category": "worlds",
     "status": "available",
@@ -44,7 +80,37 @@
       "A sky that changes through the day and night",
       "Rain, snow, mist and storm atmospheres"
     ],
-    "package": "com.watchfacestudio.blamelike"
+    "package": "com.watchfacestudio.blamelike",
+    "video": {
+      "src": "/products/web-previews/megastructure.mp4",
+      "caption": "Watch face preview with simulated storm weather and example data.",
+      "duration": 5,
+      "width": 450,
+      "height": 450
+    }
+  },
+  {
+    "slug": "flat-earth",
+    "title": "Flat Earth Animated Watch Face",
+    "description": "An antique-inspired miniature world, with weather, moon phases and a playful perspective on time.",
+    "category": "worlds",
+    "status": "available",
+    "promo": "/products/new-releases/flat-earth-campaign.webp",
+    "image": "/products/new-releases/flat-earth-dial.webp",
+    "mediaNote": "Original watch-face preview. Example values.",
+    "features": [
+      "An antique-map world on your wrist",
+      "Weather and moon phases",
+      "A playful, illustrated approach to digital time"
+    ],
+    "package": "com.watchfacestudio.terrapiatta",
+    "video": {
+      "src": "/products/web-previews/flat-earth.mp4",
+      "caption": "Product animation preview made with native artwork. Example time and weather.",
+      "duration": 18,
+      "width": 540,
+      "height": 960
+    }
   },
   {
     "slug": "solar-flare",
@@ -55,17 +121,31 @@
     "status": "available",
     "package": "com.watchfacestudio.spacesolarflare",
     "promo": "/products/new-releases/solar-flare-campaign.webp",
-    "mediaNote": "Official Google Play dial image. Campaign imagery uses an original recorded project preview with example values."
+    "mediaNote": "Official Google Play dial image. Campaign imagery uses an original recorded project preview with example values.",
+    "video": {
+      "src": "/products/web-previews/solar-flare.mp4",
+      "caption": "Product animation preview. Example data.",
+      "duration": 20,
+      "width": 450,
+      "height": 450
+    }
   },
   {
     "slug": "artemis-ii",
     "legacy": "artemis2celebration",
     "title": "Artemis II Moon Phase Digital",
     "description": "A moon phase watch face with digital time, weather forecasts and world time",
-    "image": "/products/artemis2celebration-verified.webp",
+    "image": "/products/web-previews/artemis-ii.webp",
     "category": "space",
     "status": "available",
-    "package": "com.watchfacestudio.artemis2celebration"
+    "package": "com.watchfacestudio.artemis2celebration",
+    "video": {
+      "src": "/products/web-previews/artemis-ii.mp4",
+      "caption": "Product animation preview made with native artwork. Example time and data.",
+      "duration": 16,
+      "width": 540,
+      "height": 960
+    }
   },
   {
     "slug": "cyber-mechanica",
@@ -75,7 +155,14 @@
     "image": "/products/cyber-verified.webp",
     "category": "mechanical",
     "status": "available",
-    "package": "com.watchfacestudio.cyber"
+    "package": "com.watchfacestudio.cyber",
+    "video": {
+      "src": "/products/web-previews/cyber-mechanica.mp4",
+      "caption": "Watch face preview. Example time, colour settings and data.",
+      "duration": 12,
+      "width": 478,
+      "height": 478
+    }
   },
   {
     "slug": "gear-weirdo",
@@ -85,7 +172,14 @@
     "image": "/products/gearweirdo-verified.webp",
     "category": "mechanical",
     "status": "available",
-    "package": "com.watchfacestudio.gearweirdo"
+    "package": "com.watchfacestudio.gearweirdo",
+    "video": {
+      "src": "/products/web-previews/gear-weirdo.mp4",
+      "caption": "Weirdo mode preview. Example time and data.",
+      "duration": 16,
+      "width": 478,
+      "height": 478
+    }
   },
   {
     "slug": "grunge-rock",
@@ -95,7 +189,14 @@
     "category": "everyday",
     "status": "available",
     "package": "com.watchfacestudio.grungemythsrock",
-    "mediaNote": "Official Google Play product image."
+    "mediaNote": "Official Google Play product image.",
+    "video": {
+      "src": "/products/web-previews/grunge-rock.mp4",
+      "caption": "Watch face preview. Example time and data.",
+      "duration": 16,
+      "width": 478,
+      "height": 478
+    }
   },
   {
     "slug": "kanji-wave",
@@ -105,7 +206,14 @@
     "image": "/products/kanji-wave-blue.png",
     "category": "japanese",
     "status": "available",
-    "package": "com.watchfacestudio.nihongotimewatch"
+    "package": "com.watchfacestudio.nihongotimewatch",
+    "video": {
+      "src": "/products/kanji-wave-motion.mp4",
+      "caption": "Watch face preview. Time and data are examples; some sequences use accelerated simulated time.",
+      "duration": 20,
+      "width": 450,
+      "height": 450
+    }
   },
   {
     "slug": "lava-lamp-orange",
@@ -115,7 +223,14 @@
     "image": "/products/lavaorange-verified.webp",
     "category": "everyday",
     "status": "available",
-    "package": "com.watchfacestudio.lavaorange"
+    "package": "com.watchfacestudio.lavaorange",
+    "video": {
+      "src": "/products/lavaorange-motion.mp4",
+      "caption": "Watch face preview. Time and data are examples; some sequences use accelerated simulated time.",
+      "duration": 10,
+      "width": 450,
+      "height": 450
+    }
   },
   {
     "slug": "lava-lamp-violet",
@@ -125,7 +240,14 @@
     "image": "/products/violetlava-verified.webp",
     "category": "everyday",
     "status": "available",
-    "package": "com.watchfacestudio.violetlava"
+    "package": "com.watchfacestudio.violetlava",
+    "video": {
+      "src": "/products/violetlava-motion.mp4",
+      "caption": "Watch face preview. Time and data are examples; some sequences use accelerated simulated time.",
+      "duration": 10,
+      "width": 450,
+      "height": 450
+    }
   },
   {
     "slug": "outfit",
@@ -135,7 +257,14 @@
     "image": "/products/outfit-real-colours.gif",
     "category": "everyday",
     "status": "available",
-    "package": "com.watchfacestudio.steely"
+    "package": "com.watchfacestudio.steely",
+    "video": {
+      "src": "/products/web-previews/outfit.mp4",
+      "caption": "Watch face preview. Colour selections and values are examples.",
+      "duration": 16,
+      "width": 324,
+      "height": 436
+    }
   },
   {
     "slug": "r4-star",
@@ -145,7 +274,14 @@
     "image": "/products/r4star-verified.webp",
     "category": "vintage",
     "status": "available",
-    "package": "com.watchfacestudio.r4star"
+    "package": "com.watchfacestudio.r4star",
+    "video": {
+      "src": "/products/web-previews/r4-star.mp4",
+      "caption": "Watch face preview. Example time and activity data.",
+      "duration": 12,
+      "width": 478,
+      "height": 478
+    }
   },
   {
     "slug": "r5s",
@@ -155,7 +291,14 @@
     "image": "/products/R5S-verified.webp",
     "category": "vintage",
     "status": "available",
-    "package": "com.watchfacestudio.R5S"
+    "package": "com.watchfacestudio.R5S",
+    "video": {
+      "src": "/products/web-previews/r5s.mp4",
+      "caption": "Watch face preview. Example time, step progress and colour settings.",
+      "duration": 14,
+      "width": 478,
+      "height": 478
+    }
   },
   {
     "slug": "sputnik",
@@ -165,7 +308,14 @@
     "image": "/products/sputnik-verified.webp",
     "category": "space",
     "status": "available",
-    "package": "com.watchfacestudio.sputnik"
+    "package": "com.watchfacestudio.sputnik",
+    "video": {
+      "src": "/products/sputnik-motion.mp4",
+      "caption": "Watch face preview. Time and data are examples; some sequences use accelerated simulated time.",
+      "duration": 20,
+      "width": 496,
+      "height": 480
+    }
   },
   {
     "slug": "ukiyo-wave",
@@ -185,7 +335,14 @@
     "image": "/products/voyager-analog-verified.webp",
     "category": "space",
     "status": "available",
-    "package": "com.watchfacestudio.voyageranalog"
+    "package": "com.watchfacestudio.voyageranalog",
+    "video": {
+      "src": "/products/voyageranalog-motion.mp4",
+      "caption": "Watch face preview. Time and data are examples; some sequences use accelerated simulated time.",
+      "duration": 20,
+      "width": 464,
+      "height": 480
+    }
   },
   {
     "slug": "voyager-digital",
@@ -195,7 +352,14 @@
     "image": "/products/voyager-digital-verified.webp",
     "category": "space",
     "status": "available",
-    "package": "com.watchfacestudio.voyagerdigital"
+    "package": "com.watchfacestudio.voyagerdigital",
+    "video": {
+      "src": "/products/voyagerdigital-motion.mp4",
+      "caption": "Watch face preview. Time and data are examples; some sequences use accelerated simulated time.",
+      "duration": 20,
+      "width": 464,
+      "height": 480
+    }
   },
   {
     "slug": "zodiac",
@@ -205,6 +369,13 @@
     "image": "/products/zodiac10-verified.webp",
     "category": "space",
     "status": "available",
-    "package": "com.watchfacestudio.zodiac10"
+    "package": "com.watchfacestudio.zodiac10",
+    "video": {
+      "src": "/products/web-previews/zodiac.mp4",
+      "caption": "Watch face preview. Example time and data.",
+      "duration": 20,
+      "width": 448,
+      "height": 448
+    }
   }
 ]
