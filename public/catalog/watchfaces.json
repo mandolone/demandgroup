@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T02:21:26Z",
+  "updatedAt": "2026-12-16T08:43:28Z",
   "apps": [
     {
       "packageName": "com.watchfacestudio.artemis2celebration",
@@ -47,7 +47,7 @@
     {
       "packageName": "com.watchfacestudio.lacunastudio",
       "title": "LACUNA Weather Watch Face",
-      "shortDescription": "Weather landscapes, cutout or solid time, app shortcuts and a weather-aware AOD",
+      "shortDescription": "Wear OS weather watch face: tap to reveal 30 day and night scenes.",
       "imageUrl": "https://play-lh.googleusercontent.com/hC84FCFnfEyLNsMG7awJUd8LgRh6GC1Hk69MxrRw8yZhe1lCyqF2zgBcD07fzggcx7-c_GP4ziNtk13_s4sb=s512-rw"
     },
     {
@@ -65,7 +65,7 @@
     {
       "packageName": "com.watchfacestudio.longdistancecall",
       "title": "Long Distance Call Watch Face",
-      "shortDescription": "Wear OS watch face with favorite contacts, world clocks and a day-night sky",
+      "shortDescription": "Two favorite contacts and two world clocks on one Wear OS watch face.",
       "imageUrl": "https://play-lh.googleusercontent.com/uPMFN67H2OL1krW5pmgq6RK-kgELK49BlnXqNOsSOcpJmheTXLysP-XKZnitim40_K5hb_v_N1dA-TCDXlFmkU0=s512-rw"
     },
     {
@@ -125,7 +125,7 @@
     {
       "packageName": "com.watchfacestudio.zodiac10",
       "title": "Zodiac Astrology Watch Face",
-      "shortDescription": "Zodiac watch face with a changing ring, constellations and named moon phases",
+      "shortDescription": "Wear OS zodiac watch face: 12 signs, constellations and moon phases.",
       "imageUrl": "https://play-lh.googleusercontent.com/fkStNzefZiwYA_YsFr0RoKG3k1uWcNW8KVWGcf0RLg1gwKf11DeacRuP6RPduo9oup8Rwsme9Msu-3dtGE9hJg=s512-rw"
     }
   ]
