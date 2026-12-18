@@ -8,7 +8,7 @@ export function videoPreview(product) {
 export function bioPage(products) {
   const bySlug = new Map(products.map(p => [p.slug, p]));
   const picks = ['lava-lamp-orange', 'solar-flare', 'zodiac'];
-  const latest = ['chinese-zodiac-imperial', 'lacuna', 'long-distance-call'];
+  const latest = ['roma-caelum', 'chinese-zodiac-imperial', 'lacuna'];
   const more = products.filter(p => ![...picks, ...latest].includes(p.slug));
   const labels = {'lava-lamp-orange':'Retro in motion', 'solar-flare':'A little outer space', zodiac:'Your celestial dial'};
   const card = (p, index = 10) => `<article class="bio-card" id="${p.slug}" data-bio-card data-search="${esc(p.title + ' ' + p.description)}"><div class="bio-card-top"><a class="bio-picture" href="/watch-faces/${p.slug}/" aria-label="Explore ${esc(p.title)}"><img src="${p.image}" alt="${esc(p.title)} watch face" width="450" height="450" ${index === 0 ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async"></a><div class="bio-card-copy">${labels[p.slug] ? `<p class="bio-tag">${labels[p.slug]}</p>` : ''}<h3>${esc(p.title)}</h3><p>${esc(p.description)}</p></div></div><a class="bio-buy" href="https://play.google.com/store/apps/details?id=${esc(p.package)}" data-product="${p.slug}" data-position="bio">View on Google Play</a>${videoPreview(p)}<a class="bio-detail" href="/watch-faces/${p.slug}/">Details &amp; compatibility</a></article>`;

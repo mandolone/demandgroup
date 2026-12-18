@@ -6,6 +6,10 @@ https://demandgroup.smokeandthink.com/catalog/watchfaces.json
 
 Developer: Demand Group, Google Play developer ID `6965957154471594542`.
 
+## Package policy
+
+Use com.demandgroup.* for new watch faces. Keep com.watchfacestudio.* and com.markridder.* for existing and incoming listings. Package names can include multiple valid segments. The Play listing must match the package and Demand Group developer ID. Keep published package names unchanged. Preserve both schema v1 and the endpoint for installed companions. A missing previous entry blocks refresh until reviewed.
+
 ## Catalog contract
 
 ```json
@@ -54,7 +58,7 @@ Il risultato atteso è che un nuovo quadrante pubblicato nel feed compaia nella 
 
 ## How the website maintains the JSON
 
-`python3 scripts/sync_catalog.py` discovers public apps from Demand Group's Google Play developer page in US and IT, checks the individual listings, and extracts the official title, description and icon. It also rechecks known catalog items and Google Play links in the website's `docs/index.html`. An app returning 404 in both markets is excluded. New apps appear after Google exposes them in the public developer listing; private/testing/pre-release apps are not inferred from local build files. Regional availability can differ beyond these two markets.
+`python3 scripts/sync_catalog.py` discovers public apps from Demand Group's Google Play developer page in US and IT, checks the individual listings, and extracts the official title, description and icon. It also rechecks known catalog items and Google Play links in the website's `docs/index.html`. An app returning 404 in both markets is excluded only if it was never published in the feed. New apps appear after Google exposes them in the public developer listing; private/testing/pre-release apps are not inferred from local build files. Regional availability can differ beyond these two markets.
 
 All requests must complete and validation must pass before replacing the published copies. Failed requests or unexpected page formats fail the run and retain the published catalog. Metadata comes from public Google Play HTML, so a future Google page change may require adapting the parser. GitHub Actions logs expose failures to repository administrators.
 

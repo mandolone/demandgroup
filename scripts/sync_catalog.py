@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DEVELOPER_ID = "6965957154471594542"
 PLAY = "https://play.google.com"
 OUTPUTS = (ROOT / "docs/catalog/watchfaces.json", ROOT / "public/catalog/watchfaces.json")
-PACKAGE = re.compile(r"com\.watchfacestudio\.[A-Za-z0-9_]+\Z")
+PACKAGE = re.compile(r"com\.(?:watchfacestudio|demandgroup|markridder)\.[A-Za-z][A-Za-z0-9_]*(?:\.[A-Za-z][A-Za-z0-9_]*)*\Z")
 
 
 class PlayPage(HTMLParser):
@@ -40,7 +40,7 @@ def parse_page(source):
     return page
 
 
-def discover_packages(source):
+def linked_packages(source):
     packages = set()
     for link in parse_page(source).links:
         url = urlparse(link)
@@ -48,6 +48,11 @@ def discover_packages(source):
             package = parse_qs(url.query).get("id", [""])[0]
             if PACKAGE.fullmatch(package):
                 packages.add(package)
+    return packages
+
+
+def discover_packages(source):
+    packages = linked_packages(source)
     if not packages:
         raise ValueError("Google Play returned no apps; refusing to replace the catalog")
     return packages
@@ -144,13 +149,24 @@ def sync():
         url = PLAY + "/store/apps/dev?" + urlencode({"id": DEVELOPER_ID, "hl": "en", "gl": market})
         discovered.update(discover_packages(fetch(url)))
     # Also recheck known apps: developer listings can omit apps by region.
-    candidates = discovered | {app["packageName"] for app in (previous or {}).get("apps", [])}
+    known = {app["packageName"] for app in (previous or {}).get("apps", [])}
+    candidates = discovered | known
+    products = ROOT / "website/products.json"
+    if products.exists():
+        for product in json.loads(products.read_text()):
+            if product["status"] == "available":
+                package = product["package"]
+                if not PACKAGE.fullmatch(package):
+                    raise ValueError(f"Unsupported storefront package: {package}")
+                candidates.add(package)
     index = ROOT / "docs/index.html"
     if index.exists():
-        candidates.update(re.findall(r"https://play\.google\.com/store/apps/details\?id=(com\.watchfacestudio\.[A-Za-z0-9_]+)", index.read_text()))
+        candidates.update(linked_packages(index.read_text()))
     with ThreadPoolExecutor(max_workers=4) as pool:
         apps = [app for app in pool.map(load_app, sorted(candidates)) if app is not None]
     actual = {app["packageName"] for app in apps}
+    if known - actual:
+        raise ValueError(f"Previously published packages missing: {sorted(known - actual)}")
     if not discovered.issubset(actual):
         raise ValueError("An app advertised by the developer listing is unavailable; keeping previous catalog")
     catalog = make_catalog(apps, previous)

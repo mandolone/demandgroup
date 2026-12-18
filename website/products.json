@@ -1,5 +1,27 @@
 [
   {
+    "slug": "roma-caelum",
+    "title": "Roma Caelum Weather Watch Face",
+    "description": "Watch the weather change over ancient Rome, framed by carved stone and a bronze rim.",
+    "category": "worlds",
+    "status": "available",
+    "package": "com.markridder.roma",
+    "image": "/products/web-previews/roma-caelum.webp",
+    "mediaNote": "Original watch face preview with sample time, weather and activity data.",
+    "features": [
+      "15 weather conditions with daylight and night scenes",
+      "Six colour themes, from Roman Gold to Imperial Purple",
+      "Digital time, a Roman numeral date and daily temperature highs and lows"
+    ],
+    "video": {
+      "src": "/products/web-previews/roma-caelum.mp4",
+      "caption": "Animated product preview with example readings.",
+      "duration": 20,
+      "width": 960,
+      "height": 540
+    }
+  },
+  {
     "slug": "chinese-zodiac-imperial",
     "title": "Chinese Zodiac: Imperial",
     "description": "Animated Chinese zodiac hours, a lunar calendar and your personal animal in a gold-detailed analog dial.",

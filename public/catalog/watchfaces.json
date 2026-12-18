@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T08:43:28Z",
+  "updatedAt": "2026-12-18T17:50:53Z",
   "apps": [
     {
       "packageName": "com.watchfacestudio.artemis2celebration",
@@ -91,6 +91,12 @@
       "title": "R5S: Soviet Pilot Watch Face",
       "shortDescription": "Vintage pilot watch face for Wear OS with step progress and customizable colors",
       "imageUrl": "https://play-lh.googleusercontent.com/kgTcp_0XD_16V-8rkSzXt183rU0qwL_4mNAQ2J4Y9UQvt7kzyubz1fT4jkBk9RkRPxZZTnALGEkKOhKoRXhl6g=s512-rw"
+    },
+    {
+      "packageName": "com.markridder.roma",
+      "title": "Roma Caelum Weather Watch Face",
+      "shortDescription": "Animated weather watch face for Wear OS with Roman scenery and 6 colour themes",
+      "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZ6RCNY5rRTKHFBB9mUewuKqfwCchTtZDPfUqexa2jHHWM8dMckwBty9fLx5Lpwme68GKaHpSpuzqj3Q5bosygRY4wGjehx=s512-rw"
     },
     {
       "packageName": "com.watchfacestudio.spacesolarflare",

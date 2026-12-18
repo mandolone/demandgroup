@@ -9,6 +9,7 @@ on:
     paths:
       - 'docs/index.html'
       - 'app/shop-content.ts'
+      - 'website/products.json'
       - 'scripts/sync_catalog.py'
       - 'tests/test_catalog.py'
       - '.github/workflows/sync-companion-catalog.yml'

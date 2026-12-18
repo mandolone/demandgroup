@@ -22,6 +22,30 @@ class CatalogTests(unittest.TestCase):
     def app(self):
         return catalog.parse_app(PACKAGE, LISTING)
 
+    def test_legacy_and_new_package_names(self):
+        names = [PACKAGE, "com.demandgroup.metalquadsport", "com.markridder.roma", "com.demandgroup.urlo.ceramic"]
+        links = "".join(f'<a href="/store/apps/details?id={n}">App</a>' for n in names + ["com.demandgroupfake.bad", "com.other.bad", "com.markridder..bad", "com.demandgroup.1bad"])
+        self.assertEqual(catalog.discover_packages(links), set(names))
+        apps = [catalog.parse_app(n, LISTING.replace(PACKAGE, n)) for n in names]
+        catalog.validate_catalog(catalog.make_catalog(apps))
+        for n in names:
+            self.assertEqual(set(apps[0]), {"title", "packageName", "shortDescription", "imageUrl"})
+            with self.assertRaisesRegex(ValueError, "developer"):
+                catalog.parse_app(n, LISTING.replace(PACKAGE, n).replace(catalog.DEVELOPER_ID, "wrong"))
+
+    def test_missing_legacy_entry_keeps_feed(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            outputs = [root / "a.json", root / "b.json"]
+            old = json.dumps(catalog.make_catalog([self.app()]))
+            for output in outputs:
+                output.write_text(old)
+            name = "com.markridder.roma"
+            with patch.object(catalog, "ROOT", root), patch.object(catalog, "OUTPUTS", outputs), patch.object(catalog, "fetch", return_value=f'<a href="/store/apps/details?id={name}">Roma</a>'), patch.object(catalog, "load_app", side_effect=lambda n: None if n == PACKAGE else dict(self.app(), packageName=n)):
+                with self.assertRaisesRegex(ValueError, "Previously published"):
+                    catalog.sync()
+            self.assertEqual([o.read_text() for o in outputs], [old,old])
+
     def test_metadata_entities_and_image_size(self):
         app = self.app()
         self.assertEqual(app["title"], "Outfit & Time")

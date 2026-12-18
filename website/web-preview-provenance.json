@@ -152,5 +152,18 @@
     "original": "FlatEarthShortsReel.mp4",
     "sha256": "e0d7a0eb0d3b115476efcc9ebbe7486e395265cf49baac0dc03a7f52e5eee9c7",
     "operation": "First 18s from 0s; proportional resize, H.264 encode, audio removed; no change to playback speed."
+  },
+  "roma-caelum": {
+    "src": "/products/web-previews/roma-caelum.mp4",
+    "caption": "Animated product preview with example readings.",
+    "duration": 20,
+    "width": 960,
+    "height": 540,
+    "bytes": 1348595,
+    "original": "Roma-Caelum-YouTube-1080p-EN.mp4",
+    "sha256": "0a0b428cecf06d8748601bc765c425138f8fbb27b3807ed2774dceba509a8b86",
+    "operation": "First 20 seconds, H.264, 960 x 540, muted. Original watch artwork with sample readings.",
+    "poster": "palette-1-roman-gold.png",
+    "posterSha256": "36059bf2de03bba010cff57ce0cbfa345ecee3a2560a502494d49805bdde37f2"
   }
 }
