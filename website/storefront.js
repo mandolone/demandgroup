@@ -24,6 +24,39 @@ if(form){
  more.addEventListener('click',()=>{const previous=state.shown;state.shown+=PAGE_SIZE;save();render();const next=filterProducts(products,state)[previous];next?.node.querySelector('h2 a')?.focus();});
  addEventListener('popstate',()=>{state=catalogState(location.search,collections);render();});render();
 }
+const hero=document.querySelector('.hero-carousel');
+if(hero){
+ const slides=[...hero.querySelectorAll('[data-hero-slide]')];
+ const controls=hero.querySelector('.hero-carousel-controls');
+ const dots=[...controls.querySelectorAll('[data-hero-index]')];
+ const pause=controls.querySelector('[data-hero-pause]');
+ const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');
+ let index=0,playing=!reducedMotion.matches,timer;
+ function show(next){
+  index=(next+slides.length)%slides.length;
+  slides.forEach((slide,i)=>{slide.hidden=i!==index;});
+  dots.forEach((dot,i)=>dot.setAttribute('aria-current',String(i===index)));
+ }
+ function schedule(){
+  clearInterval(timer);
+  if(playing&&!hero.matches(':hover,:focus-within')&&!document.hidden)timer=setInterval(()=>show(index+1),7000);
+ }
+ function setPlaying(value){
+  playing=value;
+  pause.textContent=playing?'Pause':'Play';
+  pause.setAttribute('aria-label',playing?'Pause slideshow':'Play slideshow');
+  schedule();
+ }
+ controls.querySelector('[data-hero-prev]').addEventListener('click',()=>{show(index-1);setPlaying(false);});
+ controls.querySelector('[data-hero-next]').addEventListener('click',()=>{show(index+1);setPlaying(false);});
+ dots.forEach((dot,i)=>dot.addEventListener('click',()=>{show(i);setPlaying(false);}));
+ pause.addEventListener('click',()=>setPlaying(!playing));
+ hero.addEventListener('mouseenter',schedule);hero.addEventListener('mouseleave',schedule);
+ hero.addEventListener('focusin',schedule);hero.addEventListener('focusout',()=>requestAnimationFrame(schedule));
+ document.addEventListener('visibilitychange',schedule);
+ reducedMotion.addEventListener('change',()=>setPlaying(!reducedMotion.matches));
+ controls.hidden=false;setPlaying(playing);
+}
 const rail=document.querySelector('#new-releases');
 if(rail){
  const controls=document.querySelector('.launch-controls');

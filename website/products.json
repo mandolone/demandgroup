@@ -12,8 +12,10 @@
     "title": "KilnSky Weather Watch Face",
     "description": "Ceramic watch face with animated weather. Tap to open a full forecast.",
     "status": "available",
-    "image": "/products/web-previews/kilnsky.webp",
-    "mediaNote": "Official Google Play product image. Time, weather and activity readings are examples."
+    "image": "/products/web-previews/kilnsky-transparent.webp",
+    "mediaNote": "Official Google Play product image. Time, weather and activity readings are examples.",
+    "promo": "/products/new-releases/kilnsky-campaign.webp",
+    "promoNote": "Official campaign artwork. Example watch-face readings."
   },
   {
     "slug": "metal-quad",
@@ -28,8 +30,10 @@
     "title": "Metal Quad Digital Watch Face",
     "description": "Animated weather, world time and a step goal ring on a Wear OS watch face",
     "status": "available",
-    "image": "/products/web-previews/metal-quad.webp",
-    "mediaNote": "Official Google Play product image. Time, weather and activity readings are examples."
+    "image": "/products/web-previews/metal-quad-transparent.webp",
+    "mediaNote": "Official Google Play product image. Time, weather and activity readings are examples.",
+    "promo": "/products/new-releases/metal-quad-campaign.webp",
+    "promoNote": "Official campaign artwork. Example watch-face readings."
   },
   {
     "slug": "roma-caelum",
@@ -38,7 +42,7 @@
     "category": "worlds",
     "status": "available",
     "package": "com.markridder.roma",
-    "image": "/products/web-previews/roma-caelum.webp",
+    "image": "/products/web-previews/roma-caelum-transparent.webp",
     "mediaNote": "Original watch face preview with sample time, weather and activity data.",
     "features": [
       "15 weather conditions with daylight and night scenes",
@@ -51,7 +55,9 @@
       "duration": 20,
       "width": 960,
       "height": 540
-    }
+    },
+    "promo": "/products/new-releases/roma-caelum-campaign.webp",
+    "promoNote": "Official campaign artwork. Example watch-face readings."
   },
   {
     "slug": "chinese-zodiac-imperial",
@@ -60,7 +66,7 @@
     "category": "worlds",
     "status": "available",
     "package": "com.watchfacestudio.chinesezodiacimperial",
-    "image": "/products/web-previews/chinese-zodiac-imperial.webp",
+    "image": "/products/web-previews/chinese-zodiac-imperial-transparent.webp",
     "mediaNote": "Original watch-face artwork. Dates, time and personal sign are examples.",
     "features": [
       "An animated animal for the current Chinese double-hour",
@@ -73,7 +79,9 @@
       "duration": 15,
       "width": 540,
       "height": 960
-    }
+    },
+    "promo": "/products/new-releases/chinese-zodiac-imperial-campaign.webp",
+    "promoNote": "Official campaign artwork. Example watch-face readings."
   },
   {
     "slug": "lacuna",
@@ -82,7 +90,7 @@
     "category": "worlds",
     "status": "available",
     "package": "com.watchfacestudio.lacunastudio",
-    "image": "/products/web-previews/lacuna.webp",
+    "image": "/products/web-previews/lacuna-transparent.webp",
     "mediaNote": "Original watch-face artwork with example time and weather data.",
     "features": [
       "Digital time with cutout and solid styles",
@@ -95,7 +103,9 @@
       "duration": 12,
       "width": 540,
       "height": 960
-    }
+    },
+    "promo": "/products/new-releases/lacuna-campaign.webp",
+    "promoNote": "Official campaign artwork. Example watch-face readings."
   },
   {
     "slug": "long-distance-call",
@@ -104,7 +114,7 @@
     "category": "everyday",
     "status": "available",
     "promo": "/products/new-releases/long-distance-call-campaign.webp",
-    "image": "/products/new-releases/long-distance-call-dial.webp",
+    "image": "/products/new-releases/long-distance-call-transparent.webp",
     "mediaNote": "Illustrated personalization example. Contact portraits are fictional; third-party apps and complication providers are not included.",
     "features": [
       "A two-part dial inspired by connection across distance",
@@ -127,7 +137,7 @@
     "category": "worlds",
     "status": "available",
     "promo": "/products/new-releases/megastructure-campaign.webp",
-    "image": "/products/new-releases/megastructure-dial.webp",
+    "image": "/products/new-releases/megastructure-transparent.webp",
     "mediaNote": "Campaign image: AI-created artistic mockup. The separate dial view is an original project capture with example values.",
     "features": [
       "Immersive weather woven into the cityscape",
@@ -189,7 +199,7 @@
     "legacy": "artemis2celebration",
     "title": "Artemis II Moon Phase Digital",
     "description": "A moon phase watch face with digital time, weather forecasts and world time",
-    "image": "/products/web-previews/artemis-ii.webp",
+    "image": "/products/web-previews/artemis-ii-transparent.webp",
     "category": "space",
     "status": "available",
     "package": "com.watchfacestudio.artemis2celebration",
@@ -257,7 +267,7 @@
     "legacy": "kanji-wave",
     "title": "Kanji Wave Japanese Watch Face",
     "description": "Japanese kanji time, parallax waves, weather and liquid step-goal animation.",
-    "image": "/products/kanji-wave-blue.png",
+    "image": "/products/kanji-wave-transparent.webp",
     "category": "japanese",
     "status": "available",
     "package": "com.watchfacestudio.nihongotimewatch",
@@ -376,7 +386,7 @@
     "legacy": "ukiyo-wave",
     "title": "Ukiyo Wave Japanese Watch Face",
     "description": "Japanese art, Arabic numerals, parallax waves, animated steps and weather.",
-    "image": "/products/ukiyo-wave-blue.png",
+    "image": "/products/ukiyo-wave-transparent.webp",
     "category": "japanese",
     "status": "available",
     "package": "com.watchfacestudio.japdigkanjiwave"

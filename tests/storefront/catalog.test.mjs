@@ -30,6 +30,20 @@ test('homepage is curated; the complete static catalog stays accessible without 
  assert.equal(home,await read('public/index.html'));
  assert.doesNotMatch(await read('docs/sitemap.xml'),/exclusive/);
 });
+test('homepage features campaign banners followed by the remaining transparent dials',async()=>{
+ const home=await read('docs/index.html');
+ const hero=home.slice(home.indexOf('id="hero-slides"'),home.indexOf('class="hero-carousel-controls"'));
+ const latest=home.slice(home.indexOf('id="new-releases"'),home.indexOf('id="all-designs"'));
+ const featured=['kilnsky','metal-quad','roma-caelum','chinese-zodiac-imperial','lacuna'];
+ for(const slug of featured){
+  const product=products.find(p=>p.slug===slug);
+  assert.ok(hero.includes(product.promo));assert.ok(latest.includes(product.promo));
+  assert.ok((await stat('docs'+product.promo)).size>0);
+  assert.ok(product.image.endsWith('-transparent.webp'));
+ }
+ assert.equal((hero.match(/data-hero-slide/g)||[]).length,6);
+ assert.equal((home.match(/class="home-dial"/g)||[]).length,products.length-featured.length);
+});
 test('legacy galleries and original recorded clips remain on individual product pages',async()=>{
  for(const p of products.filter(p=>p.legacy)){
   const source=(await read(`website/legacy-products/${p.legacy}.html`)).replaceAll('href="#collection"','href="/watch-faces/"');

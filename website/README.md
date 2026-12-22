@@ -16,7 +16,7 @@ The public site has a curated homepage, `/watch-faces/` catalog, and an individu
 
 The catalog initially shows 12 cards and reveals another 12 on request. Collection, availability, search, order and expanded count are kept in the URL; returning from a detail page restores that selection. Every product link is present in static HTML for accessibility and discovery without JavaScript. No analytics, email capture, new backend, or paid hosting was added.
 
-On phones, homepage previews can be moved manually with visible Previous/Next controls. Nothing auto-advances. Product catalogs use a compact grid rather than a mandatory carousel. The Exclusive promotion remains private and separate.
+The homepage hero cycles through the five latest campaign banners and Megastructure. Visitors can select a banner, use Previous/Next, or pause playback. Reduced-motion preferences disable autoplay. Latest releases use the same campaign art, while the rest of the homepage and catalog display transparent dial previews. On phones, the Latest rail can be moved manually. The Exclusive promotion remains private and separate.
 
 ## Research checked on 2 November 2026
 

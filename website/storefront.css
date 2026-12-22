@@ -5,3 +5,27 @@
 
 /* Current release cards and comfortable catalog reading. */
 .launch-image img{background:#0b100d}.storefront .eyebrow,.storefront .status-tag,.storefront .catalog-filters label{font-size:.875rem}.storefront .catalog-copy>p{font-size:1rem}.storefront .catalog-copy>.text-link{min-height:44px;font-size:.875rem}.storefront .launch-copy>p{font-size:1rem}.storefront .catalog-filters select{appearance:none;padding-right:2.5rem;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%23f2f4eb' stroke-width='2'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 1rem center}.site-nav nav a{min-height:44px;display:inline-flex;align-items:center}@media(max-width:640px){.site-nav{flex-wrap:wrap}.site-nav nav{flex-wrap:wrap;gap:.5rem 1rem}.storefront .catalog-copy>p{-webkit-line-clamp:4}.storefront .catalog-copy>.text-link{font-size:.875rem}.storefront .status-tag{font-size:.75rem}}
+
+/* Campaign art leads the homepage; transparent dial images follow in the collection. */
+.hero-carousel{min-width:0}
+.hero-carousel figure img{aspect-ratio:1024/500;object-fit:contain;background:#121b17;border:0;border-radius:4px}
+.hero-carousel figcaption{font-size:14px;min-height:44px;margin:12px 0 0}
+.hero-carousel figcaption a{font-weight:600;color:#f1e4c6;text-decoration:none}
+.hero-carousel-controls{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:8px}
+.hero-carousel-controls button{border:1px solid #536253;background:#19281f;color:#f1eadb;border-radius:3px;min-width:44px;min-height:44px;cursor:pointer;font:inherit}
+.hero-carousel-controls button:hover{background:#304a38}
+.hero-carousel-controls [data-hero-pause]{padding:0 12px;font-size:13px}
+.hero-dots{display:flex;align-items:center;gap:0;flex-wrap:wrap;justify-content:center}
+.hero-dots button{border:0;background:transparent;min-width:26px;min-height:44px;padding:8px}
+.hero-dots button span{display:block;width:9px;height:9px;border-radius:50%;background:#738274}
+.hero-dots button[aria-current="true"] span{background:#dfc58f;width:12px;height:12px}
+.launch-image img{aspect-ratio:1024/500;object-fit:contain;background:transparent}
+.launch-image{background:#111b17}
+.home-dial-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px}
+.home-dial{display:flex;flex-direction:column;align-items:center;gap:14px;text-decoration:none;text-align:center;padding:18px 10px 20px;min-width:0;border:1px solid #354239;background:radial-gradient(circle at 50% 34%,#263d2e80,transparent 65%),#111b17;transition:background .2s}
+.home-dial:hover{background:#253b2a}
+.home-dial img{width:100%;max-width:180px;aspect-ratio:1;object-fit:contain;display:block}
+.home-dial h3{font-size:18px;line-height:1.25;margin:0;color:#f1eadb}
+@media(min-width:641px){.launch-rail{grid-template-columns:repeat(6,minmax(0,1fr));gap:22px}.launch-card{grid-column:span 2}.launch-card:nth-child(-n+2){grid-column:span 3}.launch-card:nth-child(n+3) .launch-copy{padding:18px}.launch-card:nth-child(n+3) .launch-copy h3{font-size:24px}}
+@media(max-width:1000px){.home-dial-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}}
+@media(max-width:640px){.hero-carousel-controls{gap:4px}.hero-carousel-controls button{min-width:40px}.hero-dots button{min-width:22px;padding:4px}.hero-carousel figcaption{min-height:0}.home-dial-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.home-dial{padding:14px 10px}.home-dial h3{font-size:16px}}

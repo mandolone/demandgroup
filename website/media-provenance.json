@@ -54,5 +54,95 @@
     "sha256": "4bcfcd414d649ecc14772af1d015bbfea70c5fd78b879816b6a1865d48bfce93",
     "operation": "Official Google Play icon copied without artwork changes; listing owner and package verified.",
     "package": "com.demandgroup.metalquadsport"
+  },
+  {
+    "asset": "products/web-previews/kilnsky-transparent.webp",
+    "original": "products/web-previews/kilnsky.webp",
+    "sha256": "067f68608f5ebeb67c897d87a2ae1d750960920d1afb93adc4b800011ad4076c",
+    "operation": "Circular antialiased alpha mask to remove opaque corners; lossless WebP encoding."
+  },
+  {
+    "asset": "products/web-previews/metal-quad-transparent.webp",
+    "original": "products/web-previews/metal-quad.webp",
+    "sha256": "4bcfcd414d649ecc14772af1d015bbfea70c5fd78b879816b6a1865d48bfce93",
+    "operation": "Circular antialiased alpha mask to remove opaque corners; lossless WebP encoding."
+  },
+  {
+    "asset": "products/web-previews/roma-caelum-transparent.webp",
+    "original": "products/web-previews/roma-caelum.webp",
+    "sha256": "dfcc4d1d8248ff5025fc86a7934e02c61c0ac0364a3952a095dd09d30048ca48",
+    "operation": "Circular antialiased alpha mask to remove opaque corners; lossless WebP encoding."
+  },
+  {
+    "asset": "products/web-previews/chinese-zodiac-imperial-transparent.webp",
+    "original": "products/web-previews/chinese-zodiac-imperial.webp",
+    "sha256": "c840ae284aca4a54fe7bd7a69ef6ace78e2a7da48b5091232b1b597abfa7a1e5",
+    "operation": "Circular antialiased alpha mask to remove opaque corners; lossless WebP encoding."
+  },
+  {
+    "asset": "products/web-previews/lacuna-transparent.webp",
+    "original": "products/web-previews/lacuna.webp",
+    "sha256": "2481f1c738fbc29fd0a99b9de6685f935b492f1d34e567904127003d38a0b080",
+    "operation": "Circular antialiased alpha mask to remove opaque corners; lossless WebP encoding."
+  },
+  {
+    "asset": "products/new-releases/long-distance-call-transparent.webp",
+    "original": "products/new-releases/long-distance-call-dial.webp",
+    "sha256": "0fedc9c590d9dba63262cc6785de0cb53b066aa955d12466f021c924e45107d9",
+    "operation": "Circular antialiased alpha mask to remove opaque corners; lossless WebP encoding."
+  },
+  {
+    "asset": "products/new-releases/megastructure-transparent.webp",
+    "original": "products/new-releases/megastructure-dial.webp",
+    "sha256": "b6e56a2d424076521f56017d48071c39db064c0f378e2121225d499a8809a31e",
+    "operation": "Circular antialiased alpha mask to remove opaque corners; lossless WebP encoding."
+  },
+  {
+    "asset": "products/web-previews/artemis-ii-transparent.webp",
+    "original": "products/web-previews/artemis-ii.webp",
+    "sha256": "081a12e8784b8ca81e405b3117fed6f4d35dcde8d0dd4e518f78ee2b80cc62bd",
+    "operation": "Circular antialiased alpha mask to remove opaque corners; lossless WebP encoding."
+  },
+  {
+    "asset": "products/kanji-wave-transparent.webp",
+    "original": "products/kanji-wave-blue.png",
+    "sha256": "1237425f2cefe5c65a246277aad0862ecd06bce2ec3b51ef2c6ff4227c7899b5",
+    "operation": "Circular antialiased alpha mask to remove opaque corners; lossless WebP encoding."
+  },
+  {
+    "asset": "products/ukiyo-wave-transparent.webp",
+    "original": "products/ukiyo-wave-blue.png",
+    "sha256": "074215f54b64ecabea3b972c25e8a675fc95906c7585ed06ea350fabf0071cad",
+    "operation": "Circular antialiased alpha mask to remove opaque corners; lossless WebP encoding."
+  },
+  {
+    "asset": "products/new-releases/kilnsky-campaign.webp",
+    "original": "2026-12-11 KilnSky - Anteprima e scheda Play/Google-Play/en-US/KilnSky-Feature-Graphic-EN-1024x500.png",
+    "sha256": "6c4537ae9fb14fffa24f0163a3a457ce8c7ffeb68e5d91cc2321f213ce78b07e",
+    "operation": "WebP encoding of original campaign feature graphic; no cropping."
+  },
+  {
+    "asset": "products/new-releases/metal-quad-campaign.webp",
+    "original": "2026-12-18_Metal-Quad_Google-Play/Metal-Quad-Feature-Lime-1024x500.png",
+    "sha256": "7af5c76e8222c68c8e708ab5d51676a7d81fdf880c4f457d59dd9a116ac90c7e",
+    "operation": "WebP encoding of original campaign feature graphic; no cropping."
+  },
+  {
+    "asset": "products/new-releases/roma-caelum-campaign.webp",
+    "original": "2026-12-09-Roma-Caelum-Google-Play/02-Immagini-Google-Play/Copertine/Roma-Caelum-Feature-EN-1024x500.png",
+    "sha256": "f2f90384939a2a580101fbfc468e7834d4e0e08a0499e57c9070d8ebc236e355",
+    "operation": "WebP encoding of original campaign feature graphic; no cropping."
+  },
+  {
+    "asset": "products/new-releases/chinese-zodiac-imperial-campaign.webp",
+    "original": "2026-11-20_Chinese-Zodiac-Imperial_Lancio/02_Hero/Feature-1024x500.png",
+    "sha256": "e9ea7bf9ee30a8b05297082e6436de5d1720eed7aba9d921abc24cbb2f3d0033",
+    "operation": "WebP encoding of original campaign feature graphic; no cropping."
+  },
+  {
+    "asset": "products/new-releases/lacuna-campaign.webp",
+    "original": "2026-11-17_LACUNA_Google-Play/Copertina/feature-1024x500-meteo.png",
+    "sha256": "b0546d65af16db2dad63bc77c91adde014b734864bdfb3a3a6d6cc6fe76ec0e0",
+    "operation": "WebP encoding of original campaign feature graphic; no cropping."
   }
 ]
