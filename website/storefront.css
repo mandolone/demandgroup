@@ -29,3 +29,5 @@
 @media(min-width:641px){.launch-rail{grid-template-columns:repeat(6,minmax(0,1fr));gap:22px}.launch-card{grid-column:span 2}.launch-card:nth-child(-n+2){grid-column:span 3}.launch-card:nth-child(n+3) .launch-copy{padding:18px}.launch-card:nth-child(n+3) .launch-copy h3{font-size:24px}}
 @media(max-width:1000px){.home-dial-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}}
 @media(max-width:640px){.hero-carousel-controls{gap:4px}.hero-carousel-controls button{min-width:40px}.hero-dots button{min-width:22px;padding:4px}.hero-carousel figcaption{min-height:0}.home-dial-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.home-dial{padding:14px 10px}.home-dial h3{font-size:16px}}
+/* Keep the featured artwork visible at the top of a phone viewport. */
+@media(max-width:640px){.store-hero{padding-top:24px;gap:22px}.hero-carousel{grid-row:1}.store-hero h1{font-size:clamp(34px,10vw,44px);margin:14px 0}.store-hero .hero-actions{margin-top:16px}.store-hero .micro{margin-bottom:0}.hero-carousel-controls{margin-top:4px}}
