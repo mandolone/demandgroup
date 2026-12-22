@@ -40,5 +40,19 @@
     "original": "Solar-Flare-Thumbnail-1920x1080.jpg",
     "sha256": "1d308fe03a112719eacbd357627862b58f06f0ccdecee2c19737fddd1f104b34",
     "operation": "WebP encoding and proportional resize only"
+  },
+  {
+    "asset": "products/web-previews/kilnsky.webp",
+    "original": "https://play-lh.googleusercontent.com/pcsb/AEecphZeA8_XU_-lG2crrR4RNtLt8w38MDfsJbdgtRafZbIuwIp0_6_NLBNMu98dbRJmvEOJdySM8OkaoGSbLTJ6bZsBh-VuyH0=s512-rw",
+    "sha256": "067f68608f5ebeb67c897d87a2ae1d750960920d1afb93adc4b800011ad4076c",
+    "operation": "Official Google Play icon copied without artwork changes; listing owner and package verified.",
+    "package": "com.demandgroup.urlo.ceramic"
+  },
+  {
+    "asset": "products/web-previews/metal-quad.webp",
+    "original": "https://play-lh.googleusercontent.com/pcsb/AEecphbHIreqookHukfTJBpK87jj4W4BBq8-clh80pRg5XzlCAVBOKDX4UyyZaqNKQri-PzJ9Oeo4fng8wEv7c0B2inYzNrEhJA4=s512-rw",
+    "sha256": "4bcfcd414d649ecc14772af1d015bbfea70c5fd78b879816b6a1865d48bfce93",
+    "operation": "Official Google Play icon copied without artwork changes; listing owner and package verified.",
+    "package": "com.demandgroup.metalquadsport"
   }
 ]

@@ -1,5 +1,37 @@
 [
   {
+    "slug": "kilnsky",
+    "package": "com.demandgroup.urlo.ceramic",
+    "category": "worlds",
+    "headline": "Ceramic outside. A moving sky within.",
+    "features": [
+      "Wrist-reactive eyes and an animated sky in the mouth",
+      "Tap the mouth to open the full weather station",
+      "Seven ceramic finishes with digital time and daily activity information"
+    ],
+    "title": "KilnSky Weather Watch Face",
+    "description": "Ceramic watch face with animated weather. Tap to open a full forecast.",
+    "status": "available",
+    "image": "/products/web-previews/kilnsky.webp",
+    "mediaNote": "Official Google Play product image. Time, weather and activity readings are examples."
+  },
+  {
+    "slug": "metal-quad",
+    "package": "com.demandgroup.metalquadsport",
+    "category": "mechanical",
+    "headline": "Time, framed in metal.",
+    "features": [
+      "Digital hours and minutes in a sculpted metal layout",
+      "Animated weather and a world-clock complication for a second time zone",
+      "Step-goal progress ring, heart-rate and battery information"
+    ],
+    "title": "Metal Quad Digital Watch Face",
+    "description": "Animated weather, world time and a step goal ring on a Wear OS watch face",
+    "status": "available",
+    "image": "/products/web-previews/metal-quad.webp",
+    "mediaNote": "Official Google Play product image. Time, weather and activity readings are examples."
+  },
+  {
     "slug": "roma-caelum",
     "title": "Roma Caelum Weather Watch Face",
     "description": "Watch the weather change over ancient Rome, framed by carved stone and a bronze rim.",

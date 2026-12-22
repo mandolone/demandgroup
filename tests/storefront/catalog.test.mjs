@@ -25,7 +25,7 @@ test('every released face is linked to a verified companion-catalog package; pre
 test('homepage is curated; the complete static catalog stays accessible without JavaScript',async()=>{
  const home=await read('docs/index.html'),catalog=await read('docs/watch-faces/index.html');
  assert.equal((home.match(/class="launch-card"/g)||[]).length,5);assert.doesNotMatch(home,/class="watch-card"/);
- for(const slug of ['roma-caelum','chinese-zodiac-imperial','lacuna','long-distance-call','megastructure'])assert.ok(home.includes('/watch-faces/'+slug+'/'));
+ for(const slug of ['kilnsky','metal-quad','roma-caelum','chinese-zodiac-imperial','lacuna'])assert.ok(home.includes('/watch-faces/'+slug+'/'));
  assert.equal((catalog.match(/data-product-card /g)||[]).length,products.length);assert.match(catalog,/id="catalog-filters"/);assert.match(catalog,/id="load-more"/);assert.match(catalog,/<noscript>/);
  assert.equal(home,await read('public/index.html'));
  assert.doesNotMatch(await read('docs/sitemap.xml'),/exclusive/);

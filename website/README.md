@@ -38,3 +38,10 @@ Twenty products have user-initiated video previews, shared with the product page
 `website/bio-page.mjs`, `bio.css`, `bio.js` and `preview.css` are source files; `build-storefront.mjs` generates matching `docs`, `public` and framework copies. Product video metadata is in `products.json`; source filenames/hashes and media transformations are documented in `web-preview-provenance.json`. Previews are editor recordings or native-artwork compositions, with example data; they are not labelled as hardware recordings. LACUNA uses only the weather segment, excluding the simulated tap sequence.
 
 Use the bio URL for profile links; stories about a particular face should point straight to its Google Play listing or individual product page. Do not treat tagged buttons as collected analytics: no click counter is installed.
+
+
+## KilnSky and Metal Quad release update
+
+KilnSky (`com.demandgroup.urlo.ceramic`) was already in the live companion feed but missing from the storefront. Metal Quad (`com.demandgroup.metalquadsport`) is now added to both. Both listings were fetched directly from Google Play and validated against Demand Group’s developer ID; titles, short descriptions and icons come from those public listings. The storefront, homepage latest releases, social bio page and sitemap include both released products. The companion schema is unchanged, with all previous entries preserved.
+
+The new static images are byte-identical copies of the official store icons; their source URLs and hashes are in `media-provenance.json`. No older local editor recording was substituted for a current product image.
