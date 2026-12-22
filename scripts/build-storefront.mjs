@@ -1,7 +1,11 @@
 import {readFile,writeFile,mkdir,copyFile} from 'node:fs/promises';
 import {build} from 'esbuild';
+import {createHash} from 'node:crypto';
 import {bioPage, videoPreview} from '../website/bio-page.mjs';
 const origin='https://demandgroup.smokeandthink.com';
+const revision=createHash('sha256');
+for(const file of ['website/storefront.css','website/storefront.js','website/catalog-model.mjs'])revision.update(await readFile(file));
+const storefrontVersion=revision.digest('hex').slice(0,12);
 const products=JSON.parse(await readFile('website/products.json','utf8'));
 const categories=[
  {id:'space',name:'Space & astronomy',copy:'Orbits, signals and celestial instruments.',image:'sputnik'},
@@ -46,7 +50,7 @@ for(const p of products){
  const body=nav()+`<main id="main-content" class="storefront"><nav class="detail-breadcrumb" aria-label="Breadcrumb"><a href="/watch-faces/">All watch faces</a> / <a href="/watch-faces/?collection=${category.id}">${esc(category.name)}</a> / <span>${esc(p.title)}</span></nav><header class="detail-intro">${badge(p)}<h1>${esc(p.title)}</h1><p>${esc(p.description)}</p></header><section class="detail-body" aria-label="Product details">${content}</section>${related.length?`<section class="related-faces"><p class="eyebrow">Keep exploring</p><h2>More from this collection.</h2><div class="catalog-grid">${related.map(card).join('')}</div></section>`:''}</main>${footer}${zoom}`;
  detailPages[p.slug]={title:p.title+' — Demand Group',description:p.description,image:p.image,body};
 }
-function document(title,description,path,body,image='/hero-collection.png'){return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)}</title><meta name="description" content="${esc(description)}"><link rel="canonical" href="${origin+path}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${origin+path}"><meta property="og:type" content="website"><meta property="og:image" content="${origin+image}"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/favicon.jpg"><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/shop-fonts.css"><link rel="stylesheet" href="/shop.css?v=dial-previews-20261102"><link rel="stylesheet" href="/storefront.css"><link rel="stylesheet" href="/preview.css"></head><body>${body}<script type="module" src="/storefront.js"></script><script type="module" src="/bio.js"></script><script src="/shop.js" defer></script><script src="/consent.js" defer></script></body></html>\n`;}
+function document(title,description,path,body,image='/hero-collection.png'){return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)}</title><meta name="description" content="${esc(description)}"><link rel="canonical" href="${origin+path}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${origin+path}"><meta property="og:type" content="website"><meta property="og:image" content="${origin+image}"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/favicon.jpg"><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/shop-fonts.css"><link rel="stylesheet" href="/shop.css?v=dial-previews-20261102"><link rel="stylesheet" href="/storefront.css?v=${storefrontVersion}"><link rel="stylesheet" href="/preview.css"></head><body>${body}<script type="module" src="/storefront.js?v=${storefrontVersion}"></script><script type="module" src="/bio.js"></script><script src="/shop.js" defer></script><script src="/consent.js" defer></script></body></html>\n`;}
 const bioHtml=bioPage(products);
 const bioTitle='Demand Group — Find Your Watch Face';
 const bioDescription='Original Wear OS watch faces, designed in Italy. Watch previews, explore new releases and find your favourite on Google Play.';
