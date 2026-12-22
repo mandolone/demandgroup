@@ -24,7 +24,7 @@
 .home-dial-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:24px}
 .home-dial{display:flex;flex-direction:column;align-items:center;gap:14px;text-decoration:none;text-align:center;padding:18px 10px 20px;min-width:0;border:1px solid #354239;background:radial-gradient(circle at 50% 34%,#263d2e80,transparent 65%),#111b17;transition:background .2s}
 .home-dial:hover{background:#253b2a}
-.home-dial img{width:100%;max-width:180px;aspect-ratio:1;object-fit:contain;display:block}
+.home-dial img{width:100%;max-width:180px;height:auto;aspect-ratio:1;object-fit:contain;display:block}
 .home-dial h3{font-size:18px;line-height:1.25;margin:0;color:#f1eadb}
 @media(min-width:641px){.launch-rail{grid-template-columns:repeat(6,minmax(0,1fr));gap:22px}.launch-card{grid-column:span 2}.launch-card:nth-child(-n+2){grid-column:span 3}.launch-card:nth-child(n+3) .launch-copy{padding:18px}.launch-card:nth-child(n+3) .launch-copy h3{font-size:24px}}
 @media(max-width:1000px){.home-dial-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}}
