@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T17:50:53Z",
+  "updatedAt": "2026-12-22T00:51:14Z",
   "apps": [
     {
       "packageName": "com.watchfacestudio.artemis2celebration",
@@ -43,6 +43,12 @@
       "title": "Kanji Wave Japanese Watch Face",
       "shortDescription": "Wear OS watch face with Japanese kanji time, moving waves and Mount Fuji.",
       "imageUrl": "https://play-lh.googleusercontent.com/XhSDJKAhl8BTygZuSV204Dj2iLLBwV6xR8g0b-9OP3_xlYbwSG78CBHAogWfakeEBJ2tttmUjBm2c-7Jzy0P98w=s512-rw"
+    },
+    {
+      "packageName": "com.demandgroup.urlo.ceramic",
+      "title": "KilnSky Weather Watch Face",
+      "shortDescription": "Ceramic watch face with animated weather. Tap to open a full forecast.",
+      "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZeA8_XU_-lG2crrR4RNtLt8w38MDfsJbdgtRafZbIuwIp0_6_NLBNMu98dbRJmvEOJdySM8OkaoGSbLTJ6bZsBh-VuyH0=s512-rw"
     },
     {
       "packageName": "com.watchfacestudio.lacunastudio",
