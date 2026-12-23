@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T20:05:54Z",
+  "updatedAt": "2026-12-23T14:05:40Z",
   "apps": [
     {
       "packageName": "com.watchfacestudio.artemis2celebration",
@@ -103,6 +103,12 @@
       "title": "R5S: Soviet Pilot Watch Face",
       "shortDescription": "Vintage pilot watch face for Wear OS with step progress and customizable colors",
       "imageUrl": "https://play-lh.googleusercontent.com/kgTcp_0XD_16V-8rkSzXt183rU0qwL_4mNAQ2J4Y9UQvt7kzyubz1fT4jkBk9RkRPxZZTnALGEkKOhKoRXhl6g=s512-rw"
+    },
+    {
+      "packageName": "com.demandgroup.retrosteeldigital",
+      "title": "Retro Steel Digital Watch Face",
+      "shortDescription": "Large digits, current weather and a customizable complication for Wear OS",
+      "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphYU3rv-dtvfDYkNITyO67jaGIBxW884-t9x2SYQYQ-zIcHPXjF9ujGED4tr5KufYh0VxwCyNktG2BRa_oLBFmLVo9AT9k4=s512-rw"
     },
     {
       "packageName": "com.markridder.roma",
