@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T14:05:40Z",
+  "updatedAt": "2026-12-29T20:12:33Z",
   "apps": [
     {
       "packageName": "com.watchfacestudio.artemis2celebration",
       "title": "Artemis II Moon Phase Digital",
-      "shortDescription": "Moon phase watch face: colour themes, weather, world time & optional animation",
+      "shortDescription": "Wear OS watch face with the current moon phase and a stylized Artemis II route.",
       "imageUrl": "https://play-lh.googleusercontent.com/hq1Ut1pPyhHG7GHTEUZKw4PX1Oi-DBYDgUGDcFxtKVDUcAdSXozenvteMaVWXIVs8WEOUO4VfkPZpUwUVeeZZQ=s512-rw"
     },
     {
@@ -17,7 +17,7 @@
     {
       "packageName": "com.watchfacestudio.cyber",
       "title": "Cyber Mechanica Watch Face",
-      "shortDescription": "Futuristic watch face for Wear OS with weather, steps and three color styles",
+      "shortDescription": "Industrial analog watch face for Wear OS with weather and three color styles.",
       "imageUrl": "https://play-lh.googleusercontent.com/4HsTi8Gr2fiKX0OU7uixdnHvSXnw5yMaH92jSIE0pxNT8h0qnTulRbqMhXe5MnaXRAJQpFgPbXkb27I-HOmk=s512-rw"
     },
     {
@@ -83,7 +83,7 @@
     {
       "packageName": "com.demandgroup.metalquadsport",
       "title": "Metal Quad Digital Watch Face",
-      "shortDescription": "Animated weather, world time and a step goal ring on a Wear OS watch face",
+      "shortDescription": "Sporty metal watch face for Wear OS. Tap to reveal animated weather.",
       "imageUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphbHIreqookHukfTJBpK87jj4W4BBq8-clh80pRg5XzlCAVBOKDX4UyyZaqNKQri-PzJ9Oeo4fng8wEv7c0B2inYzNrEhJA4=s512-rw"
     },
     {
@@ -101,7 +101,7 @@
     {
       "packageName": "com.watchfacestudio.R5S",
       "title": "R5S: Soviet Pilot Watch Face",
-      "shortDescription": "Vintage pilot watch face for Wear OS with step progress and customizable colors",
+      "shortDescription": "Vintage pilot watch face for Wear OS. The bezel lights up as you walk.",
       "imageUrl": "https://play-lh.googleusercontent.com/kgTcp_0XD_16V-8rkSzXt183rU0qwL_4mNAQ2J4Y9UQvt7kzyubz1fT4jkBk9RkRPxZZTnALGEkKOhKoRXhl6g=s512-rw"
     },
     {
@@ -119,7 +119,7 @@
     {
       "packageName": "com.watchfacestudio.spacesolarflare",
       "title": "Solar Flare Space Watch Face",
-      "shortDescription": "Animated space watch face with solar flares, Earth, Moon and Big Dipper steps.",
+      "shortDescription": "Animated space watch face: your steps light up the Big Dipper. For Wear OS.",
       "imageUrl": "https://play-lh.googleusercontent.com/32C3eZGT9nQ3cHYqM4DUg1m2Y8HAaJTqtToV5grDpm7UsqfB8Sio5RuboRXZvUaYZQHr7Fx4jwJFArwnPPkY=s512-rw"
     },
     {
